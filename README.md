@@ -57,4 +57,9 @@ https://github.com/valiotti/plotly-superstore
 This analysis is based on historical sample data and
 does not represent verified current market demand.
 <img width="1760" height="435" alt="image" src="https://github.com/user-attachments/assets/1f542a70-ea25-46c7-94d6-51a5a1cdf938" />
+<img width="986" height="477" alt="image" src="https://github.com/user-attachments/assets/57cba6e3-572d-4ae2-8c80-2f9679d4797e" />
+<img width="1753" height="546" alt="image" src="https://github.com/user-attachments/assets/f954fc74-0bc2-4d27-bdf5-5ff87746000b" />
+<img width="1065" height="566" alt="image" src="https://github.com/user-attachments/assets/7e7dfa0e-ea7a-4e1f-87aa-eb55e53dac64" />
+
+
 
