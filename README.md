@@ -56,3 +56,5 @@ https://github.com/valiotti/plotly-superstore
 ## Disclaimer
 This analysis is based on historical sample data and
 does not represent verified current market demand.
+<img width="1760" height="435" alt="image" src="https://github.com/user-attachments/assets/1f542a70-ea25-46c7-94d6-51a5a1cdf938" />
+
