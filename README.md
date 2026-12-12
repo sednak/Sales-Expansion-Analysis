@@ -1,5 +1,5 @@
 
-# Sales Analysis and Expansion Opportunities
+# Geospatial Data Analysis
 
 ## Project Overview
 This project analyses retail sales across US states and cities
